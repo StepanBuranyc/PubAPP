@@ -1,0 +1,6 @@
+{
+  "name": "PubApp",
+  "description": "A cozy, ambient virtual space to discuss anything—from science and society to daily life and philosophy—filled with friendly virtual patron friends, interactive chat, public topics, and sharing boards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
